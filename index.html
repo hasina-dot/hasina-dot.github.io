@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+   <!-- Basic Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+<!-- Filled Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+<!-- Brand Icons -->
+<link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+   <title>Portfolio-HARIVOLA Noro Hasina Marieline</title>
+</head>
+<style>
+   * {
+    margin: 0;
+    padding-left: 0;
+    box-sizing:border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: apple-system, sans-serif
+}
+
+:root{
+    --bg-color: #fff;
+    --sind-bg-color: #d5fdf9;
+    --text-color: #000;
+    --main-color: #007f73;
+}
+
+html {
+    font-size: 62,5%;
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+section{
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+/* Header Section code */
+
+.header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 5%;
+    background: var(--main-color);
+    backdrop-filter: blur(10px);
+    transition:all 0.Ss ease;
+}
+
+.logo{
+    font-size: 2rem;
+    color: var(--bg-color);
+    font-weight: 7000;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.navbar a {
+    font-size: 1.5rem;
+    color: var(--bg-color);
+    margin-left: 2rem;
+    font-weight:500;
+    transition: 0.3 ease;
+}
+
+.navbar a:hover,
+.navbar a.active{
+    color: var(--text-color);
+}
+
+#menu-icone{
+    font-size: 3.6rem;
+    color: var(--bg-color);
+    cursor:pointer ;
+    display: none;
+}
+
+/* Home Section Code */
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-img img{
+    width: 25vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px var(--main-color);
+    cursor: pointer;
+    animation: floatImage 4s ease-in-out infinite;
+    transition: 0.4s ease;
+}
+
+.home-img img:hover {
+    box-shadow: 0 0 20px var(--main-color),
+                0 0 30px var(--main-color),
+                0 0 40px var(--main-color);
+}
+
+@keyframes flootImage{
+    0% {
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.home-content {
+    margin-left: 2rem;
+}
+
+.home-content h3 {
+    font-size: 2.7rem;
+    font-weight: 500;
+}
+
+.home-content h3:nth-of-type(2){
+    margin-bottom: 3rem;
+}
+
+span {
+    color: var(--main-color);
+}
+
+.home-content h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.home-content P {
+    font-size: 1.3rem;
+}
+
+.Social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 0.2rem solid var(--main-color);
+    border-radius: 50%;
+    font-size: 2rem;
+    color: var(--main-color)
+}
+
+.Social-media a:hover {
+    transform: scale(1.2)translateY(-10px);
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 25px var(--main-color);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    border-radius: 2rem;
+    box-shadow: none;
+    font-size: 2.5rem;
+    color: var(--bg-color);
+    letter-spacing: 0.1rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    box-shadow: 0.0 1.5rem;
+}
+
+/* About Section Code*/
+
+.about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2ream;
+    background: var(--snd-bg-color);
+}
+
+.heading {
+    font-size: 2rem;
+    text-align: center;
+}
+.about-content {
+    padding: 0.4rem;
+}
+
+.about-content h2 {
+    text-align: left;
+    line-height: 1.2;
+}
+.about-content h3{
+    font-size: 2rem;
+}
+.about-content p {
+    font-size: 1.5rem;
+    margin: 1rem 0 2rem;
+}
+.card-section{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 50%;
+    flex-wrap: wrap;
+}
+
+.Card{
+    background: #f5f5f5;
+    padding: 25px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.Card h2{
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+.Card ul{
+    list-style: none;
+    padding: 0;
+}
+.Card ul li{
+    padding: 8PX;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Contact Section Code */
+
+.contact {
+    background: var(--bg-color);
+}
+
+.contact h2 {
+    margin-bottom: 3rem;
+    color: var(--main-color);
+}
+.contact form {
+    max-width: 80rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.contact form .input-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contact form .input-box input,
+.contact form textarea {
+    width: 80%;
+    padding: 1.3%;
+    font-size: 1.5%;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border-radius: 0.8%;
+    border: 0.22rem solid var(--main-color);
+    margin: 0.6rem 0;
+    resize: none;
+}
+
+.contact form .input-box input {
+    font-size: 2rem;
+    width: 45%;
+    margin: 0.6rem 0.30rem;
+}
+
+.contact form .btn {
+    margin-top: 2rem;
+}
+/* Footer Section Code */
+
+.footer {
+    position: relative;
+    bottom: 0;
+    width: 80%;
+    padding: 35px 0;
+    background-color: var(--snd-bg-color);
+}
+ 
+
+.footer .copyright {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--text-color);
+}   
+
+.container{
+    display: flex;
+    gap: 40px;
+}
+
+.circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: conic-gradient(#007f73 0% 90%,white 90% 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.circle::before{
+    content:"";
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.text{
+    position: absolute;
+    color: #007f73;
+    font-weight: bold;
+}
+.skill{
+    text-align: center;
+    color:black;
+}
+
+</style>
+<body>
+
+   <!--Header Section Code-->
+
+   <header class="header">
+      <a href="#hone"class="logo">HARIVOLA Noro Hasina Marieline</a>
+      
+      <i class="bx bx-menu" id="menu-icon"></i>
+
+      <nav class="navbar">
+          <a href="#accueil">Accueil</a>
+          <a href="#apropos">A Propos</a>
+          <a href="#formation">Formation</a>
+          <a href="#compétences">Compétences</a>
+          <a href="#contact">Contact</a>
+
+      </nav>   
+   </header>
+   
+   <!--Home Section Code-->
+
+   <section class="home" id="home">
+      <div class="home-img">
+         <img src="n.jpg"alt="Profile Image"
+      </div>
+
+      <div class="home-content">
+         <div>
+            <h3>Bonjour, je m'appelle hasina</h3>
+            <h1>HARIVOLA Noro Hasina Marieline</h1>
+            <h3> je suis <i style="color: #007f73;">développeuse Web</i></h3>
+            <p>Je suis étudiante en formatique à l'EMIT(Ecole de Management et d'Innovation Technologique) Université de Fianarantsoa.
+            Passionnée par le développement web.</p>
+      
+         </div>
+         
+          <div class="Social-media">
+               <a href="https://www.facebook.com/profile.php?id=61580180519074" target="_blank"><i class="fab fa-facebook"></i></a>
+               <a href="https://github.com/hasina-dot" target="_blank"><i class="fab fa-github"></i></a>
+               <a href="https://wa.me/261345630038" target="_blank"><i class="fa-brand fa-whatsapp"></i></a>
+               <a href="mailto:hasinamarieline@gmail.com" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+                
+          </div>
+            <a href="index.html"class="btn">Télécharger le cv</a>
+      </div>
+   </section>
+   <!--About Section Code-->
+   <section class="about" id="about">
+      <div class="about-content">
+         <h2 class="heading" id="apropos"> A Propos de Moi</h2>
+         <h3>Je suis développeuse web</h3>
+          <p>Je Suis étudiante en informatique à l'EMIT,Université de Fianarantsoa,dans le parcours DA2I.Passionnée par le développement Web.
+            Je cherche toujours à ameliorer mes Compétences en programmation et en technologie.</p>
+      </div>
+   </section>
+
+   <!--Formation Section Code-->
+
+   <section class="cards-section">
+
+    <div class="card">
+
+       <h2 class="heading" id="formation">Formation</h2>
+       <ul>
+           <li><strong>2016-2017</strong>:CEPE au EPP Tatabe Anteza</li>
+           <li><strong>2020-2021</strong>:BEPC au CEG Tatamalaza Fandriana</li>
+           <li><strong>2024-2025</strong>:BAC série S au lyCée Fandriana</li>
+           <li><strong>2026</strong>:L1 à l'Université de l'<a href="https//www.emit.mg">EMIT</a> Fianarantsoa, mention informatique</li>
+        </ul>
+    </div>
+    </section>
+
+    <section>
+        <h2 class="heading" id="compétences">Mes competence</h2>
+         <div class="container">
+            <div class="skill">
+                <div class="circle">
+                    <span class="text">75%</span>
+                </div>
+                <p>HTML</p>
+            </div>
+            <div class="skill">
+                <div class="circle">
+                    <span class="text">60%</span>
+                </div>
+                <p>CSS</p>
+            </div>
+            <div class="skill">
+                <div class="circle">
+                    <span class="text">40%</span>
+                </div>
+                <p>JS</p>
+            </div>
+            <div class="skill">
+                <div class="circle">
+                    <span class="text">20%</span>
+                </div>
+                <p>Python</p>
+            </div>
+
+         </div>
+    </section>
+    
+
+    <!--Contact Section Code-->
+
+    <section class="contact" id="contact"
+    <h2 class="heading">contactez <span>Moi</span></h2>
+
+    <form action="mailto:hasinamarieline@gmail.com">
+        <div class="input-box">
+            <input type="text" placeholder="Nom complet">
+            <input type="email" name="Email" placeholder="Adresse Email">
+        </div>
+            <div class="input-box">
+            <input type="text" placeholder="Numéro téléphone">
+            <input type="email" name="Email" placeholder="Objet email">
+        </div>
+  
+        <textarea name="message" id="" rows="7" cols="30" style="font-size: 1.5em;" placeholder="Votre Message"></textarea>
+        <input type="submit" value="Envoyer le message" class="btn">
+    </form>
+</Section>
+
+<!--Footer Section Code-->
+
+<footer class="footer">
+    <div class="Social">
+
+    </div>
+    <p class="copyright">
+    </p>
+</footer>
+
+
+
+
+</body>
+</html>
